@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Background Color Change</title>
+</head>
+<body>
+
+<script>
+  const colors = ["red", "yellow", "green", "blue", "pink", "orange"];
+  let index = 0;
+
+  function changeBackground() {
+    document.body.style.backgroundColor = colors[index];
+    index = (index + 1) % colors.length;
+  }
+
+  // Call the function every 2 seconds
+  setInterval(changeBackground, 2000);
+</script>
+
+</body>
+</html>
+

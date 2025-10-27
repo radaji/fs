@@ -1,0 +1,35 @@
+<html>
+<body>
+
+<p id="demo"></p>
+
+<script>
+document.getElementById("demo").innerHTML = "Hello World!";
+var h,m,s;
+
+h=0;
+m=0;
+s=0;
+function f()
+{
+//document.write("Hello");
+ s=s+1;
+ if(s==60)
+ {
+  m=m+1;
+  s=0;
+ }
+ if(m==60)
+ {
+  h=h+1;
+  m=0;
+  s=0;
+ }
+ document.getElementById("h11").innerHTML=h+":"+m+":"+s
+}
+setInterval(f,1000);
+</script>
+<h1 id="h11">00:00:00</h1>
+</body>
+</html>
+
